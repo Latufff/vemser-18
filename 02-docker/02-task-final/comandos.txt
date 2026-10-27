@@ -1,0 +1,18 @@
+Lucas de Abreu Latuf
+Data: 27/10/2026
+
+Comandos em ordem cronológica:
+
+mkdir -p 02-docker/02-task-final
+
+cd 02-docker/02-task-final
+
+$ git clone https://github.com/docker/getting-started-todo-app .
+
+$ ls
+
+$ docker compose -f docker-compose.yaml config
+
+$ docker compose -f docker-compose.yaml up --build -d
+
+$ docker compose -f docker-compose.yaml ps
