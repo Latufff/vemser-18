@@ -1,12 +1,11 @@
-package Task01;
+package Ex1;
 
 public class ProdutoFisico extends Produto {
 
     private double peso;
     private double taxaFrete;
 
-    public ProdutoFisico(String nome, double precoBase,
-                         double peso, double taxaFrete) {
+    public ProdutoFisico(String nome, double precoBase, double peso, double taxaFrete) {
         super(nome, precoBase);
         this.peso = peso;
         this.taxaFrete = taxaFrete;
@@ -17,12 +16,14 @@ public class ProdutoFisico extends Produto {
     }
 
     public double getTaxaFrete() {
+
         return taxaFrete;
     }
 
     @Override
     public double calcularPrecoFinal() {
-        return getPrecoBase() + (this.peso * this.taxaFrete);
+
+        return getPrecoBase() + (peso * taxaFrete);
     }
 }
 

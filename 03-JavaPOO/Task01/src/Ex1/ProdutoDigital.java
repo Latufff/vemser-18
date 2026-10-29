@@ -1,4 +1,4 @@
-package Task01;
+package Ex1;
 
 public class ProdutoDigital extends Produto {
 
@@ -9,13 +9,14 @@ public class ProdutoDigital extends Produto {
         this.tamanhoArquivoMb = tamanhoArquivoMb;
     }
 
-    public double getTamanhoArquivoMb(){
+    public double getTamanhoArquivoMb() {
+
         return tamanhoArquivoMb;
     }
 
     @Override
-    public double calcularPrecoFinal(){
-        return getPrecoBase() + (this.tamanhoArquivoMb * 0.10);
-    }
+    public double calcularPrecoFinal() {
 
+        return getPrecoBase() + (tamanhoArquivoMb * 0.10);
+    }
 }

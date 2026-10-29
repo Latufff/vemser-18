@@ -1,4 +1,4 @@
-package Task01;
+package Ex1;
 
 public class Produto {
 
@@ -8,23 +8,21 @@ public class Produto {
     public Produto(String nome, double precoBase) {
         this.nome = nome;
         this.precoBase = precoBase;
-
     }
 
     public String getNome() {
+
         return nome;
     }
 
     public double getPrecoBase() {
+
         return precoBase;
     }
 
-    public double calcularPrecoFinal(){
-        return this.precoBase;
+    public double calcularPrecoFinal() {
+
+        return precoBase;
     }
 
-    public void exibirInformacoes(){
-        System.out.println("Nome do produto: " + nome);
-        System.out.println("Preço final: " + calcularPrecoFinal());
-    }
 }
