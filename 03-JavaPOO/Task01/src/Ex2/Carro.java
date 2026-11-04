@@ -28,4 +28,13 @@ public class Carro extends Veiculo{
 
         return getPrecoBase() * 0.05;
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+
+        System.out.println("Quantidade de portas: " + quantidadeDePortas);
+        System.out.println("Ar-condicionado: " +
+                (temArCondicionado ? "Sim" : "Não"));
+    }
 }

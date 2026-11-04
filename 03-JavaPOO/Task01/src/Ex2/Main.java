@@ -69,19 +69,10 @@ public class Main {
 
         System.out.println("\n=== RELATÓRIO DA FROTA ===");
 
-        for (int i = 0; i < frota.length; i++) {
+        for (Veiculo veiculo : frota) {
 
-            Veiculo veiculo = frota[i];
+            veiculo.exibirDados();
 
-            System.out.println("\nMarca: " + veiculo.getMarcaVeiculo());
-            System.out.println("Modelo: " + veiculo.getModeloVeiculo());
-            System.out.println("Ano: " + veiculo.getAnoFabricacaoVeiculo());
-
-            System.out.printf("Preço base: R$ %.2f%n",
-                    veiculo.getPrecoBase());
-
-            System.out.printf("Imposto: R$ %.2f%n",
-                    veiculo.calcularImposto());
 
             System.out.println("--------------------------");
         }

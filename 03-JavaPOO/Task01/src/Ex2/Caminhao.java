@@ -31,4 +31,12 @@ public class Caminhao extends Veiculo{
             return getPrecoBase() * 0.07;
         }
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+
+        System.out.println("Capacidade de carga: " + capacidadeDeCarga + " toneladas");
+        System.out.println("Quantidade de eixos: " + quantidadeDeEixos);
+    }
 }

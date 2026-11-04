@@ -38,4 +38,13 @@ public class Veiculo {
         return precoBase;
     }
 
+    public void exibirDados() {
+        System.out.println("Marca: " + marcaVeiculo);
+        System.out.println("Modelo: " + modeloVeiculo);
+        System.out.println("Ano: " + anoFabricacaoVeiculo);
+
+        System.out.printf("Preço base: R$ %.2f%n", precoBase);
+        System.out.printf("Imposto: R$ %.2f%n", calcularImposto());
+
+    }
 }
