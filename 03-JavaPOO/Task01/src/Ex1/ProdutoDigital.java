@@ -19,4 +19,10 @@ public class ProdutoDigital extends Produto {
 
         return getPrecoBase() + (tamanhoArquivoMb * 0.10);
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Tamanho do arquivo: " + tamanhoArquivoMb + " MB");
+    }
 }

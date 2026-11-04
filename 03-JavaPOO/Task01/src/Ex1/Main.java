@@ -16,15 +16,10 @@ public class Main {
         Produto[] produtos = {fisico, digital, promocional};
 
         for (Produto produto : produtos) {
-            System.out.println("Produto: " + produto.getNome());
 
-            System.out.printf("Preço base: R$ %.2f%n",
-                    produto.getPrecoBase());
+            produto.exibirDados();
 
-            System.out.printf("Preço final: R$ %.2f%n",
-                    produto.calcularPrecoFinal());
-
-            System.out.println("--------------------------");
+            System.out.println("---------------------------");
         }
     }
 }

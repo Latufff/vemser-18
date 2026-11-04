@@ -25,5 +25,12 @@ public class ProdutoFisico extends Produto {
 
         return getPrecoBase() + (peso * taxaFrete);
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Peso: " + peso + " kg");
+        System.out.printf("Taxa de frete por kg: R$ %.2f%n", taxaFrete);
+    }
 }
 
