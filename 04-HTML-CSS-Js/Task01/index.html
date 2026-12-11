@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vida Saúde - Início</title>
+
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo-principal">
+        Pular para o conteúdo
+    </a>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.svg" alt="" width="45" height="45">
+            <span>Vida Saúde</span>
+        </div>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html" aria-current="page">Início</a>
+            <a href="planos.html">Planos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="acessibilidade">
+            <button id="aumentar" aria-label="Aumentar fonte">A+</button>
+            <button id="diminuir" aria-label="Diminuir fonte">A-</button>
+            <button id="contraste" aria-pressed="false">
+                Alto contraste
+            </button>
+        </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+
+        <section class="banner">
+            <h1>Cuidando de você e da sua família</h1>
+
+            <p>
+                Conheça nossos planos de saúde e encontre
+                a opção ideal para suas necessidades.
+            </p>
+
+            <figure>
+                <img id="imagem-banner"
+                     src="img/banner.svg"
+                     alt="Ilustração de atendimento médico"
+                     width="600"
+                     height="260">
+
+                <figcaption>
+                    Cuidado e atenção em todas as etapas da vida.
+                </figcaption>
+            </figure>
+
+            <button id="filtro-imagem" aria-pressed="false">
+                Alternar filtro da imagem
+            </button>
+
+            <a class="botao" href="planos.html">
+                Conheça nossos planos
+            </a>
+        </section>
+
+        <section>
+            <h2>Nossos diferenciais</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Atendimento 24 horas</h3>
+                    <p>Suporte para nossos beneficiários.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Rede credenciada</h3>
+                    <p>Hospitais, clínicas e laboratórios.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Planos flexíveis</h3>
+                    <p>Opções individuais e familiares.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Precisa de atendimento?</h2>
+
+            <p>
+                <a href="contato.html">Entre em contato conosco</a>.
+            </p>
+
+            <p>
+                Emergências médicas:
+                <a href="tel:192">SAMU 192</a>.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Vida Saúde - Projeto educacional fictício.</p>
+        <p>
+            <a href="contato.html">Atendimento e ouvidoria</a>
+        </p>
+        <p>Emergências: <a href="tel:192">192</a></p>
+        <p>&copy; <span class="ano"></span> Vida Saúde</p>
+    </footer>
+
+</body>
+</html>

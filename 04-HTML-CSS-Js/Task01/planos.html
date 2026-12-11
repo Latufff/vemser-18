@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vida Saúde - Planos</title>
+
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo-principal">
+        Pular para o conteúdo
+    </a>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.svg" alt="" width="45" height="45">
+            <span>Vida Saúde</span>
+        </div>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="planos.html" aria-current="page">Planos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="acessibilidade">
+            <button id="aumentar" aria-label="Aumentar fonte">A+</button>
+            <button id="diminuir" aria-label="Diminuir fonte">A-</button>
+            <button id="contraste" aria-pressed="false">
+                Alto contraste
+            </button>
+        </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+
+        <h1>Nossos planos</h1>
+
+        <p>Escolha o plano que melhor atende suas necessidades.</p>
+
+        <section>
+            <h2>Modalidades disponíveis</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Individual</h3>
+                    <p>Consultas e exames para uma pessoa.</p>
+                    <a href="contato.html">Solicitar plano individual</a>
+                </article>
+
+                <article class="card">
+                    <h3>Familiar</h3>
+                    <p>Proteção para toda a sua família.</p>
+                    <a href="contato.html">Solicitar plano familiar</a>
+                </article>
+
+                <article class="card">
+                    <h3>Empresarial</h3>
+                    <p>Assistência médica para sua equipe.</p>
+                    <a href="contato.html">Solicitar plano empresarial</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Prazos de carência</h2>
+
+            <table>
+                <caption>Exemplo de carências dos planos fictícios</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Procedimento</th>
+                        <th scope="col">Carência</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Urgência</th>
+                        <td>24 horas</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Consultas</th>
+                        <td>30 dias</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Internações</th>
+                        <td>180 dias</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Partos a termo</th>
+                        <td>300 dias</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>Valores de carência ilustrativos para fins acadêmicos.</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Vida Saúde - Projeto educacional fictício.</p>
+        <p>
+            <a href="contato.html">Atendimento e ouvidoria</a>
+        </p>
+        <p>Emergências: <a href="tel:192">192</a></p>
+        <p>&copy; <span class="ano"></span> Vida Saúde</p>
+    </footer>
+
+</body>
+</html>

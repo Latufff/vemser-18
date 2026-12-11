@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vida Saúde - Contato</title>
+
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo-principal">
+        Pular para o conteúdo
+    </a>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.svg" alt="" width="45" height="45">
+            <span>Vida Saúde</span>
+        </div>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="planos.html">Planos</a>
+            <a href="contato.html" aria-current="page">Contato</a>
+        </nav>
+
+        <div class="acessibilidade">
+            <button id="aumentar" aria-label="Aumentar fonte">A+</button>
+            <button id="diminuir" aria-label="Diminuir fonte">A-</button>
+            <button id="contraste" aria-pressed="false">
+                Alto contraste
+            </button>
+        </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+
+        <h1>Entre em contato</h1>
+
+        <p>Preencha o formulário para solicitar atendimento ou cotação.</p>
+
+        <p>Todos os campos são obrigatórios. Use apenas dados fictícios.</p>
+
+        <form id="formulario">
+
+            <label for="nome">Nome completo</label>
+            <input type="text"
+                   id="nome"
+                   name="nome"
+                   autocomplete="name"
+                   minlength="3"
+                   required>
+
+            <label for="email">E-mail</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   autocomplete="email"
+                   required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel"
+                   id="telefone"
+                   name="telefone"
+                   autocomplete="tel"
+                   inputmode="numeric"
+                   pattern="[0-9]{10,11}"
+                   aria-describedby="dica-telefone"
+                   required>
+
+            <small id="dica-telefone">
+                Informe o DDD e o telefone, somente números.
+            </small>
+
+            <fieldset>
+                <legend>Modalidade do plano</legend>
+
+                <label for="plano">Selecione o plano</label>
+
+                <select id="plano" name="plano" required>
+                    <option value="">Selecione</option>
+                    <option value="individual">Individual</option>
+                    <option value="familiar">Familiar</option>
+                    <option value="empresarial">Empresarial</option>
+                </select>
+
+            </fieldset>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem"
+                      name="mensagem"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit">Enviar solicitação</button>
+
+            <p id="resultado" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Vida Saúde - Projeto educacional fictício.</p>
+        <p>
+            <a href="contato.html">Atendimento e ouvidoria</a>
+        </p>
+        <p>Emergências: <a href="tel:192">192</a></p>
+        <p>&copy; <span class="ano"></span> Vida Saúde</p>
+    </footer>
+
+</body>
+</html>
