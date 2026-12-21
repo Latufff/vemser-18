@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Cores principais do site */
+@theme {
+  --color-ink: #191932;
+  --color-brand: #5536cd;
+}
+
+/* Configurações gerais da página */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #faf9f6;
+  color: var(--color-ink);
+}
+
+/* Destaca os elementos durante a navegação por teclado */
+:focus-visible {
+  outline: 3px solid #ce4f16;
+  outline-offset: 4px;
+}
+
+button {
+  cursor: pointer;
+}
+
+@layer components {
+
+  /* Limita a largura e centraliza o conteúdo */
+  .wrap {
+    @apply mx-auto w-[90%] max-w-6xl;
+  }
+
+  /* Pequenos títulos de identificação */
+  .tag {
+    @apply font-mono text-xs font-bold uppercase tracking-widest text-brand;
+  }
+
+  /* Estrutura das páginas de conteúdo */
+  .lesson {
+    @apply mx-auto w-[90%] max-w-3xl py-12 text-lg leading-relaxed text-slate-700;
+  }
+
+  .lesson h1 {
+    @apply mt-3 mb-5 text-4xl font-bold tracking-tight text-ink sm:text-6xl;
+  }
+
+  .lesson h2 {
+    @apply mt-9 mb-3 text-2xl font-bold tracking-tight text-ink;
+  }
+
+  .lesson p {
+    @apply mb-4;
+  }
+
+  .lesson a {
+    @apply text-brand underline underline-offset-4;
+  }
+
+  /* Aparência dos exemplos de código */
+  .lesson pre {
+    @apply my-5 overflow-x-auto rounded-xl bg-ink p-5 text-sm leading-7 text-lime-200;
+  }
+
+  /* Estilização dos botões */
+  .action {
+    @apply rounded-lg bg-brand px-5 py-3 text-base font-bold text-white transition-colors hover:bg-indigo-800;
+  }
+}
